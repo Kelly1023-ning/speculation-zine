@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import {createPosterReader} from './reader.js?v=all-labels-v3';
+import {createPosterReader} from './reader.js?v=thread-perf-v1';
 import {createLayeredClosedScrapbookModel} from './models/createDiaryModel.js';
 import {createBinding} from './binding.js?v=edge-retract-1';
 const renderer=new THREE.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true,preserveDrawingBuffer:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NoToneMapping;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
