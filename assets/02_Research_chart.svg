@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2200" viewBox="0 0 1800 2200">
+<rect x="0" y="0" width="1800" height="2200" fill="#FFFFFF"/>
+<rect x="85" y="75" width="55" height="12" fill="#B1E6FC"/>
+<rect x="148" y="75" width="55" height="12" fill="#DDF1B5"/>
+<text x="85" y="175.4" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="56" fill="#203E42">What looks confident?</text>
+<text x="85" y="235.3" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="27" fill="#727272">让女性看起来“自信”的视觉因素排名</text>
+<text x="85" y="299.3" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="27" fill="#727272">Visual cues of confidence · Q6 · Multiple response · n=68</text>
+<text x="85" y="456.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="41" fill="#203E42">Posture leads the reported visual cues.</text>
+<text x="85" y="512.5" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="25" fill="#727272">身体姿势或动作是本次样本最常选择的视觉线索。</text>
+<text x="85" y="658.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="32" fill="#203E42">Body posture / movement</text>
+<text x="85" y="693.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="22" fill="#727272">身体姿势或动作</text>
+<rect x="690" y="643" width="850" height="35" fill="#ECECEC"/>
+<rect x="690" y="643" width="700.0" height="35" fill="#B1E6FC"/>
+<text x="1565" y="663.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="31" fill="#203E42">82.4%</text>
+<text x="1565" y="697.0" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="20" fill="#727272">n=56</text>
+<text x="85" y="784.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="32" fill="#203E42">Facial expression</text>
+<text x="85" y="819.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="22" fill="#727272">面部表情</text>
+<rect x="690" y="769" width="850" height="35" fill="#ECECEC"/>
+<rect x="690" y="769" width="562.5" height="35" fill="#DDF1B5"/>
+<text x="1565" y="789.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="31" fill="#203E42">66.2%</text>
+<text x="1565" y="823.0" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="20" fill="#727272">n=45</text>
+<text x="85" y="910.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="32" fill="#203E42">Background / setting</text>
+<text x="85" y="945.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="22" fill="#727272">背景或所处环境</text>
+<rect x="690" y="895" width="850" height="35" fill="#ECECEC"/>
+<rect x="690" y="895" width="375.0" height="35" fill="#B1E6FC"/>
+<text x="1565" y="915.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="31" fill="#203E42">44.1%</text>
+<text x="1565" y="949.0" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="20" fill="#727272">n=30</text>
+<text x="85" y="1036.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="32" fill="#203E42">Clothing</text>
+<text x="85" y="1071.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="22" fill="#727272">服装</text>
+<rect x="690" y="1021" width="850" height="35" fill="#ECECEC"/>
+<rect x="690" y="1021" width="250.0" height="35" fill="#DDF1B5"/>
+<text x="1565" y="1041.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="31" fill="#203E42">29.4%</text>
+<text x="1565" y="1075.0" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="20" fill="#727272">n=20</text>
+<text x="85" y="1162.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="32" fill="#203E42">Makeup / hairstyle</text>
+<text x="85" y="1197.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="22" fill="#727272">妆容与发型</text>
+<rect x="690" y="1147" width="850" height="35" fill="#ECECEC"/>
+<rect x="690" y="1147" width="212.5" height="35" fill="#B1E6FC"/>
+<text x="1565" y="1167.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="31" fill="#203E42">25.0%</text>
+<text x="1565" y="1201.0" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="20" fill="#727272">n=17</text>
+<text x="85" y="1288.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="32" fill="#203E42">Camera angle</text>
+<text x="85" y="1323.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="22" fill="#727272">摄影角度</text>
+<rect x="690" y="1273" width="850" height="35" fill="#ECECEC"/>
+<rect x="690" y="1273" width="87.5" height="35" fill="#DDF1B5"/>
+<text x="1565" y="1293.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="31" fill="#203E42">10.3%</text>
+<text x="1565" y="1327.0" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="20" fill="#727272">n=7</text>
+<text x="85" y="1414.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="32" fill="#203E42">Other</text>
+<text x="85" y="1449.8" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="22" fill="#727272">其他</text>
+<rect x="690" y="1399" width="850" height="35" fill="#ECECEC"/>
+<rect x="690" y="1399" width="37.5" height="35" fill="#B1E6FC"/>
+<text x="1565" y="1419.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="31" fill="#203E42">4.4%</text>
+<text x="1565" y="1453.0" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="20" fill="#727272">n=3</text>
+<text x="85" y="1812.5" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="25" fill="#727272">Each bar = respondents selecting the option / 68; totals can exceed 100%.</text>
+<text x="85" y="1850.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="21" fill="#727272">每项比例=选择人数÷68；多选比例之和可超过100%。</text>
+<text x="85" y="1912.5" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="25" fill="#727272">7 responses exceed the requested 3 choices; all recorded choices retained.</text>
+<text x="85" y="1950.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="21" fill="#727272">7条回答超过题面最多3项；保留全部原始选择。</text>
+<text x="85" y="2012.5" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="25" fill="#727272">A basis for testing visual variables, not proof of their causal importance.</text>
+<text x="85" y="2050.9" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="21" fill="#727272">可作为视觉变量实验的线索，不能证明改变某一因素的因果效果。</text>
+<text x="85" y="2130.7" font-family="Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="23" fill="#727272">Wenjuanxing survey · N=68 · 22 Nov 2026                                      02 / 05</text>
+</svg>

@@ -1,0 +1,57 @@
+{
+  "width": 2505,
+  "height": 3513,
+  "threads": [
+    {
+      "src": "internalized-thread-0.png",
+      "occlusion": "internalized-thread-occlusion-0.png",
+      "bbox": [
+        483,
+        0,
+        840,
+        2222
+      ],
+      "occlusionBBox": [
+        383,
+        0,
+        940,
+        2222
+      ],
+      "name": "图层 26 拷贝 4"
+    },
+    {
+      "src": "internalized-thread-1.png",
+      "occlusion": "internalized-thread-occlusion-1.png",
+      "bbox": [
+        706,
+        0,
+        810,
+        1437
+      ],
+      "occlusionBBox": [
+        606,
+        0,
+        910,
+        1437
+      ],
+      "name": "图层 26 拷贝 2"
+    },
+    {
+      "src": "internalized-thread-2.png",
+      "occlusion": "internalized-thread-occlusion-2.png",
+      "bbox": [
+        1792,
+        0,
+        2293,
+        1481
+      ],
+      "occlusionBBox": [
+        1692,
+        0,
+        2393,
+        1481
+      ],
+      "name": "图层 26 拷贝 5"
+    }
+  ]
+}

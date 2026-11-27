@@ -1,0 +1,42 @@
+{
+  "海报": "/Users/kelly_m/Downloads/interactive project/Ningning_02_Power_Performed.psd",
+  "第一张": "画板 1，原始合并预览像素；不重绘、不重新排版",
+  "红线": [
+    "画板 1/图层 15（含原蒙版）",
+    "画板 1/图层 13"
+  ],
+  "拉动上限": "84 PSD pixels，约为页面宽度的3.35%；线结和端点固定",
+  "Q8新版": "/Volumes/磁盘/interactive project/弹窗可编辑素材/01_WARNING_THE_SOCIAL_MIRROR.svg",
+  "网页导出": "q8-receipt-v5.png；14:53保存的新字体稿，原 SVG 保留可编辑。",
+  "翻页": "现有 LeafThrough 0.1.8，封面、空白页、海报按阅读顺序装订",
+  "Q8文件SHA256": "428b09f818a90b0f4f4eaaed436f1aed42682b68ec326bcf0c718dcf5879769b",
+  "Q11便签源文件": "/Users/kelly_m/Downloads/interactive project/弹窗可编辑素材/03_SMILE_THE_RULES.ai",
+  "Q11源文件SHA256": "f5379773e67381c6956cdb0ebcbdd0a39c1a5b654bd5e9d5ffedbf61ac6fdb61",
+  "Q11网页SVG": "q11-note-v2.svg，从已保存的 Illustrator 原文件导出，文字作为路径保留原字体外观；原 AI 继续可编辑。",
+  "Q11入口": "第一张海报右下 Smile. Pose. Behave. 标签",
+  "第二张可点击标签": {
+    "FAKE POWER": {
+      "源文件": "/Volumes/磁盘/interactive project/弹窗可编辑素材/Power_Performed_三个标签/01_FAKE_POWER_Q6.svg",
+      "SHA256": "bb54f9c769fe9858501557d3e48205bd61f23da657ac2882df367c34ccc7c866",
+      "网页素材": "power-fake-v1.png",
+      "字体": "按原 SVG 字体导出；不重排，不发布字体文件"
+    },
+    "ARTIFICIAL": {
+      "源文件": "/Volumes/磁盘/interactive project/弹窗可编辑素材/Power_Performed_三个标签/02_ARTIFICIAL_Q4_Q11.svg",
+      "SHA256": "45082d3ae802d505b44633fc3344263a23f8c9b831b09da8c0674cda5eed242d",
+      "网页素材": "power-artificial-v1.png",
+      "字体": "按原 SVG 字体导出；不重排，不发布字体文件"
+    }
+  },
+  "第二张其他元素": "Cost 与其他海报元素不新增点击；第三张不暴露第二张热区。",
+  "第二张可拉红线": {
+    "源文件": "/Volumes/磁盘/interactive project/Ningning_02_Power_Performed.psd",
+    "图层": [
+      "画板 2/图层 26",
+      "画板 2/图层 26 拷贝 2",
+      "画板 2/图层 26 拷贝"
+    ],
+    "变形": "只用原图层像素和原蒙版，三条线独立轻拉，端点与线结不移动；最大横向偏移84源像素，松手回弹。",
+    "遮挡": "保留原人物、纸标签在红线前方的遮挡；未选中的第四条斜线保持静止。"
+  }
+}
