@@ -5,8 +5,8 @@ import {LeafThroughObject} from './vendor/leafthrough/index.js';
 // No new cord, synthetic stroke, portrait repaint, or layout change is introduced.
 export async function createPosterReader({renderer,scene,camera,coverTexture,onEnter,onExit}){
  const canvas=renderer.domElement,root='./assets/reader/';
- const loadImage=src=>new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(new Error(`素材无法载入: ${src}`));im.src=src;});
- const [meta,powerMeta,internalMeta]=await Promise.all(['threads.json','power-threads.json','internalized-threads.json'].map(async name=>(await fetch(root+name)).json()));
+ const loadImage=src=>new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(new Error(`素材无法载入: ${src}`));im.src=src+'?v=psd-1128-1633';});
+ const [meta,powerMeta,internalMeta]=await Promise.all(['threads.json','power-threads.json','internalized-threads.json'].map(async name=>(await fetch(root+name+'?v=psd-1128-1633')).json()));
  const definitions=[{page:2,meta,original:'expectation-original.webp',base:'expectation-thread-base.webp'},{page:4,meta:powerMeta,original:'poster-1.webp',base:'power-thread-base.webp'},{page:6,meta:internalMeta,original:'poster-2.webp',base:'internalized-thread-base.webp'}];
  const bundles=await Promise.all(definitions.map(async definition=>{
   const [original,base,...images]=await Promise.all([loadImage(root+definition.original),loadImage(root+definition.base),...definition.meta.threads.map(t=>loadImage(root+t.src))]);

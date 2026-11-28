@@ -3,21 +3,35 @@
   "height": 3513,
   "threads": [
     {
-      "src": "original-thread-0.png",
+      "src": "expectation-thread-0.png",
+      "occlusion": "expectation-thread-occlusion-0.png",
       "bbox": [
         1530,
         5,
         1929,
         2190
       ],
+      "occlusionBBox": [
+        1430,
+        5,
+        2029,
+        2190
+      ],
       "name": "图层 15"
     },
     {
-      "src": "original-thread-1.png",
+      "src": "expectation-thread-1.png",
+      "occlusion": "expectation-thread-occlusion-1.png",
       "bbox": [
         307,
         5,
         515,
+        1973
+      ],
+      "occlusionBBox": [
+        207,
+        5,
+        615,
         1973
       ],
       "name": "图层 13"
